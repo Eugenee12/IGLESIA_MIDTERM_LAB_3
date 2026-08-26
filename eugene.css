@@ -1,0 +1,394 @@
+:root {
+    --dark: #17221f;
+    --green: #4f765f;
+    --light-green: #dfe9df;
+    --cream: #f6f5ef;
+    --white: #ffffff;
+    --text: #26332e;
+    --muted: #748079;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.login-page {
+    background:
+        radial-gradient(circle at 10% 20%, #dfe9df 0, transparent 25%),
+        radial-gradient(circle at 90% 80%, #d5e2d7 0, transparent 25%),
+        var(--cream);
+}
+
+.auth-box {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(23, 34, 31, 0.12);
+    border: 1px solid rgba(79, 118, 95, 0.12);
+}
+
+.brand-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border-radius: 16px;
+    background: var(--dark);
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.brand-name {
+    margin-top: 12px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+
+.custom-tabs {
+    background: #eef2ed;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.custom-tabs .nav-link {
+    color: #66736c;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.custom-tabs .nav-link.active {
+    background: var(--dark);
+    color: white;
+}
+
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #d7ded9;
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(79, 118, 95, 0.12);
+}
+
+
+.btn-neostride {
+    background: var(--dark);
+    border: none;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.btn-neostride:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(23, 34, 31, 0.18);
+}
+
+.switch-btn {
+    border: none;
+    background: none;
+    color: var(--green);
+    font-weight: 700;
+}
+
+.custom-alert {
+    background: var(--light-green);
+    color: #3d5c49;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.custom-navbar {
+    background: var(--dark);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.nav-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: var(--green);
+    border-radius: 9px;
+    margin-right: 7px;
+}
+
+.custom-navbar .nav-link {
+    color: #d9e1dc;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.custom-navbar .nav-link:hover {
+    color: white;
+}
+
+.logout-link {
+    border: 1px solid #66736c;
+    border-radius: 8px;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+
+.hero-section {
+    background: var(--dark);
+    color: white;
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.hero-label {
+    color: #759b80;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+.hero-section h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 0.98;
+    letter-spacing: -3px;
+    font-weight: 700;
+}
+
+.hero-section h1 span {
+    color: #91b49a;
+}
+
+.hero-text {
+    color: #bdc9c1;
+    max-width: 530px;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+.hero-btn {
+    margin-top: 15px;
+    background: #91b49a;
+    color: var(--dark);
+}
+
+.hero-btn:hover {
+    background: white;
+    color: var(--dark);
+}
+
+.hero-card {
+    min-height: 300px;
+    border-radius: 25px;
+    background: #454c49;
+    padding: 35px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.hero-card h3 {
+    position: relative;
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.hero-card p {
+    position: relative;
+    color: #b7c5bc;
+}
+
+.circle-design {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 35px solid #4f765f;
+    top: -65px;
+    right: -50px;
+}
+
+.mini-line {
+    width: 50px;
+    height: 4px;
+    background: #91b49a;
+}
+
+
+.features-section {
+    padding: 90px 0;
+    background: var(--cream);
+}
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-heading h2,
+.info-section h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.feature-card {
+    background: white;
+    padding: 32px;
+    border-radius: 18px;
+    border: 1px solid #e4e8e4;
+    transition: 0.25s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(23, 34, 31, 0.1);
+    border-color: #b9cdbd;
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-green);
+    color: var(--green);
+    border-radius: 12px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.feature-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin: 15px 0 25px;
+}
+
+.feature-link {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+
+.info-section {
+    background: #e3ebe4;
+    padding: 90px 0;
+}
+
+.info-section p:not(.hero-label) {
+    color: #66736c;
+    line-height: 1.8;
+}
+
+.progress-box {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(23, 34, 31, 0.06);
+}
+
+.progress {
+    height: 8px;
+    background: #e1e7e2;
+}
+
+.progress-bar {
+    background: var(--dark);
+}
+
+
+.custom-footer {
+    background: var(--dark);
+    color: white;
+    padding: 45px 0 25px;
+}
+
+.custom-footer h4 {
+    font-weight: 700;
+}
+
+.custom-footer p {
+    color: #9ca9a1;
+}
+
+@media (max-width: 767px) {
+
+    .auth-box {
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+
+    .hero-section {
+        padding: 70px 0;
+    }
+
+    .hero-section h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-card {
+        min-height: 250px;
+    }
+
+    .features-section,
+    .info-section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2,
+    .info-section h2 {
+        font-size: 32px;
+    }
+
+    .custom-navbar .nav-link {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+}
